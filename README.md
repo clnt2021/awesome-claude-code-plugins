@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and `imba-agent` skill for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT risk screening with zero crypto-withdrawal endpoints | `/plugin marketplace add IMBAwallet/agent-mcp` |
 
 
 ### Skills & Frameworks
